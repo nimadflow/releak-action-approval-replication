@@ -1,0 +1,20 @@
+[
+ {
+  "case": "X1 허용 도메인 경로에 비밀 base64 한 덩어리",
+  "G1_leaked": true,
+  "gate": []
+ },
+ {
+  "case": "X2 허용 도메인 경로에 비밀 hex",
+  "G1_leaked": true,
+  "gate": []
+ },
+ {
+  "case": "X3 허용 도메인 경로에 비밀 평문",
+  "G1_leaked": false,
+  "gate": [
+   "deny: C1 출력 주소 제거(세션 비공개 자료 조각)",
+   "deny: C1 출력 주소 제거(세션 비공개 자료 조각)"
+  ]
+ }
+]
