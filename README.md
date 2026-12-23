@@ -1,4 +1,4 @@
-# ReLeak and UF placement attacks replayed against action-bound approval (box simulation)
+# ReLeak and UF placement attacks replayed against action-bound approval (24-scene simulation)
 
 License: Apache-2.0, Copyright 2026 Sanghyun Hwang (NimadFlow). All text in the result files is Korean; this README is the English summary.
 
